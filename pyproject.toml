@@ -1,0 +1,11 @@
+# build.py only uses the Python standard library; uv.lock records that there are no
+# third-party dependencies.
+[project]
+name = "gladi-de"
+version = "0.0.0"
+description = "Static site gladi.de"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
