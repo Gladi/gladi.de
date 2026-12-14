@@ -29,10 +29,10 @@ PROJECTS = [
      "tags": ["Discord", "tag_translation", "AGPL-3.0"],
      "links": [("website", "https://yatb.gladi.de"), ("github", "https://github.com/Gladi/yatb")]},
     {"name": "GFK-Bot", "icon": "gfk-bot", "status": "live", "sub": "gfk_sub", "text": "gfk_text",
-     "tags": ["Discord", "Star Trek Fleet Command", "AGPL-3.0"],
-     "links": [("github", "https://github.com/Gladi/gfk-bot")]},
-    {"name": "401-Bot", "icon": "401-bot", "status": "wip", "sub": "b401_sub", "text": "b401_text",
      "tags": ["Discord", "Star Trek Fleet Command"], "links": []},
+    {"name": "401-Bot", "icon": "401-bot", "status": "live", "sub": "b401_sub", "text": "b401_text",
+     "tags": ["Discord", "Star Trek Fleet Command", "AGPL-3.0"],
+     "links": [("website", "https://401.gladi.de"), ("github", "https://github.com/Gladi/401-bot")]},
 ]
 
 TEXT = {
@@ -52,7 +52,8 @@ TEXT = {
                     "status roles, incident reports with statistics, event planning with voice channels, and server "
                     "logs.",
         "b401_sub": "Server bot",
-        "b401_text": "Coordination across the alliances of a Star Trek Fleet Command server. Currently being planned.",
+        "b401_text": "Runs the shared Discord server of all alliances on a Star Trek Fleet Command server: "
+                     "verification, alliance roles on a website, RoE reports, the territory draft and Senate votes.",
         "support": "Support",
         "support_text": "My projects are free. Tips go straight into server hosting, translation and API costs - "
                         "thank you!",
@@ -97,7 +98,8 @@ TEXT = {
                     "Mitgliederabgleich, Status-Rollen, Vorfallmeldungen mit Statistik, Eventplanung mit "
                     "Sprachkanälen und Server-Logs.",
         "b401_sub": "Server-Bot",
-        "b401_text": "Abstimmung zwischen den Allianzen eines Star Trek Fleet Command-Servers. Gerade in Planung.",
+        "b401_text": "Betreut den gemeinsamen Discord-Server aller Allianzen eines Star Trek Fleet Command-Servers: "
+                     "Verifizierung, Allianz-Rollen per Website, RoE-Meldungen, Gebietswahl und Senats-Abstimmungen.",
         "support": "Unterstützen",
         "support_text": "Meine Projekte sind kostenlos. Spenden fließen direkt in Server, Übersetzungs- und "
                         "API-Kosten - danke!",
